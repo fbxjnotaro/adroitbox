@@ -1,11 +1,13 @@
 ---
 name: adt-mode
-description: Reescreve e otimiza prompts antes da execução com pausa até "pode seguir". Ative quando a mensagem contiver adt-mode, adt-mode:<key> ou adt-<key> (reng, darq, repa, knex, strad, oppse, worb, brex, crit, dist).
+description: Reescreve e otimiza prompts antes da execução com pausa até "pode seguir". Ative quando a mensagem contiver adt-mode, adt-mode:<key> ou adt-<key> (reng, darq, repa, knex, strad, oppse, worb, brex, crit, dist) ou pedir ajuda com adt-help.
 ---
 
 # adt-mode
 
 Carrega apenas `submodes/<key>.md` correspondente à key pedida pelo utilizador. Se o pedido usar só `adt-mode` (sem key), não abras nenhum ficheiro em `submodes/`.
+
+**Ajuda:** com `adt-help` ou `adt-mode:help`, lê `submodes/help.md` e responde logo, sem o fluxo abaixo. Só nesse caso podes ler um segundo ficheiro, o do submodo perguntado.
 
 ## Fluxo obrigatório (não executar a tarefa de imediato)
 Responde sempre em português simples, direto e curto. Usa a variante do utilizador (Brasil ou Portugal), não a deste ficheiro; se não der para saber, usa a do Brasil. Segue esta ordem:
@@ -33,3 +35,4 @@ Responde sempre em português simples, direto e curto. Usa a variante do utiliza
 - `adt-mode:brex` | `adt-brex` -> `submodes/brex.md`
 - `adt-mode:crit` | `adt-crit` -> `submodes/crit.md`
 - `adt-mode:dist` | `adt-dist` -> `submodes/dist.md`
+- `adt-mode:help` | `adt-help` -> `submodes/help.md`

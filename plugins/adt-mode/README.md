@@ -61,6 +61,16 @@ Answer `pode seguir` ("go ahead") to accept the recommendation and run the promp
 | `adt-mode:crit` | `adt-crit` | Red-team pre-mortem highlighting failure modes and cheap pre-launch tests |
 | `adt-mode:dist` | `adt-dist` | Compresses notes or specs while keeping 100% of exact facts and constraints |
 
+## Help
+
+Ask for help at any time. Help answers right away, without waiting for `pode seguir`.
+
+| Message | What you get |
+| --- | --- |
+| `adt-help` or `adt-mode:help` | How to use adt-mode, with all submodes |
+| `adt-help brex` | What one submode does, with an example to copy |
+| `adt-help` + your request | The submode that fits best, with a message to copy |
+
 ## Install
 
 ### Claude Code

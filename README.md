@@ -11,7 +11,7 @@ Official plugin catalog for [adroitbox.com](https://adroitbox.com) (Claude & Cur
 
 | Plugin | Version | Description | Docs |
 | --- | --- | --- | --- |
-| `adt-mode` | `1.0.0` | IPS (Improve Prompt System): base workflow + 10 on-demand submodes | [plugins/adt-mode](./plugins/adt-mode/README.md) |
+| `adt-mode` | `1.1.0` | IPS (Improve Prompt System): base workflow + 10 on-demand submodes and built-in help | [plugins/adt-mode](./plugins/adt-mode/README.md) |
 
 ## License
 
