@@ -1,5 +1,8 @@
 <p align="left">
-  <img src="./assets/logo.svg" alt="adt-mode — IPS by adroitbox.com" width="380" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/logo-dark.svg" />
+    <img src="./assets/logo.svg" alt="adt-mode — IPS by adroitbox.com" width="380" />
+  </picture>
 </p>
 
 **adt-mode** is the first plugin from [adroitbox.com](https://adroitbox.com): an **IPS (Improve Prompt System)** that turns rough requests into compact, high-precision prompts before execution and pauses until you confirm (`"pode seguir"`).
@@ -96,3 +99,7 @@ Load the catalog in `.cursor-plugin/marketplace.json`, or copy these into your p
 ## Brand
 
 Built by [adroitbox.com](https://adroitbox.com).
+
+## License
+
+[MIT](./LICENSE)
