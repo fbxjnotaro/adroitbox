@@ -1,8 +1,8 @@
 # `reng` — Reverse Engineering (`adt-mode:reng` | `adt-reng`)
 
-- **Diagnóstico:** avalia se `target` é mensurável e se `deadline` (quando informado; é recomendado, não obrigatório) é realista ou ótimo para o ponto de partida.
-- **Fazer:**
-  - Se for **meta futura**: partir do `target` pronto e recuar etapa por etapa até hoje; por etapa (máx. 1 linha por item), listar `marco verificável | habilidade mínima | decisão-chave (com trade-off)`. Fechar com a rota mais rápida e o que ignorar agora.
-  - Se for **artefato pronto**: extrair estrutura/peças, reconstruir o modelo/lógica de construção e validar contra o comportamento real (incluindo gargalos).
-  - Se o prazo original não for viável ou ótimo, não o alteres em silêncio: mantém no diagnóstico e sugere o prazo revisado em `[Opcional]`.
-  - Marcadores comuns: `[nível]`, `[h/semana]`, `[orçamento]`, `[prazo]`.
+- **Diagnosis:** assess whether the `target` is measurable and whether the `deadline` (when given; recommended, not required) is realistic or optimal for the starting point.
+- **Do:**
+  - For a **future goal**: start from the finished `target` and work back step by step to today; per step (max. 1 line per item), list `verifiable milestone | minimum skill | key decision (with trade-off)`. End with the fastest route and what to ignore for now.
+  - For a **finished artifact**: extract its structure/parts, reconstruct the model/logic behind it and validate against real behavior (including bottlenecks).
+  - If the original deadline is not viable or optimal, do not change it silently: keep it in the diagnosis and suggest the revised deadline under `[Optional]`.
+  - Common placeholders: `[level]`, `[hours/week]`, `[budget]`, `[deadline]`.

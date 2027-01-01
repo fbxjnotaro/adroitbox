@@ -9,7 +9,7 @@
     {
       "name": "adt-mode",
       "source": "./plugins/adt-mode",
-      "description": "IPS (Improve Prompt System) — fluxo base adt-mode + 10 submodos sob demanda."
+      "description": "IPS (Improve Prompt System): improves your prompt before running it, with 10 on-demand submodes and help."
     }
   ]
 }

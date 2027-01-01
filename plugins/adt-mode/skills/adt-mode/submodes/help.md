@@ -1,27 +1,29 @@
-# `help` — Ajuda (`adt-mode:help` | `adt-help`)
+# `help` — Help (`adt-mode:help` | `adt-help`)
 
-Responde logo. Não uses o fluxo obrigatório: sem diagnóstico, sem prompt otimizado e sem esperar por "pode seguir". Não executes nenhuma tarefa.
+Answer right away, in the user's language. Do not use the required flow: no diagnosis, no optimized prompt and no waiting for a go-ahead. Do not run any task.
 
-Escolhe o caso pelo texto que vem depois de `adt-help`:
+Pick the case from the text after `adt-help`:
 
-1. **Sem texto:** mostra o guia geral.
-   - Como usar, em 3 passos: escrever `adt-mode` ou `adt-<key>` + pedido; ler o prompt melhorado; responder "pode seguir" ou "pode seguir + escolha".
-   - A tabela de submodos abaixo, com atalho e quando usar.
-   - Fecha com: `adt-help <submodo>` explica um submodo, e `adt-help <pedido>` sugere o melhor.
-2. **Nome de um submodo** (ex.: `adt-help brex`, `adt-help adt-brex`): lê `submodes/<key>.md` e explica em até 120 palavras: para que serve, quando usar, o que recebes, o que convém informar e 1 exemplo pronto a copiar.
-3. **Um pedido ou uma dúvida** (ex.: `adt-help quero decidir entre dois empregos`): sugere 1 submodo com o motivo em 1 frase e dá a mensagem pronta a copiar, com o pedido do utilizador. Se nenhum se encaixar, sugere `adt-mode`. Se for uma dúvida sobre o adt-mode, responde a ela.
-4. **Nome que não existe** (ex.: `adt-help brix`): diz que não existe e sugere o mais parecido.
+1. **No text:** show the general guide.
+   - How to use it, in 3 steps: write `adt-mode` or `adt-<key>` + a request; read the improved prompt; reply "go ahead" or "go ahead + choice".
+   - The submode table below, with shortcut and when to use it, and 1 example to copy.
+   - Close with: `adt-help <submode>` explains one submode, and `adt-help <request>` suggests the best one.
+2. **A submode name** (e.g. `adt-help brex`, `adt-help adt-brex`): read `submodes/<key>.md` and explain in up to 120 words: what it is for, when to use it, what you get, what to include and 1 example ready to copy.
+3. **A request or question** (e.g. `adt-help I need to choose between two jobs`): suggest 1 submode with the reason in 1 sentence, and give a message ready to copy with the user's request. If none fits, suggest `adt-mode`. If it is a question about adt-mode, answer it.
+4. **A name that does not exist** (e.g. `adt-help brix`): say so and suggest the closest one.
 
-| Atalho | Quando usar | Exemplo |
+Translate the text and examples into the user's language:
+
+| Shortcut | When to use it | Example |
 | --- | --- | --- |
-| `adt-mode` | melhorar qualquer pedido | `adt-mode: escreve um email aos clientes sobre o novo preço` |
-| `adt-reng` | partir da meta ou de algo pronto e recuar até hoje | `adt-reng quero lançar um curso em 90 dias` |
-| `adt-darq` | comparar opções e decidir | `adt-darq contratar um freelancer ou um funcionário?` |
-| `adt-repa` | pensar no problema antes da solução | `adt-repa meus clientes cancelam no segundo mês` |
-| `adt-knex` | extrair o que importa de um material | `adt-knex [colar o texto]` |
-| `adt-strad` | escolher prioridades e próximos passos | `adt-strad faturo 12 mil por mês e quero chegar a 20 mil` |
-| `adt-oppse` | encontrar oportunidades pouco exploradas | `adt-oppse 5 oportunidades para quem sabe Excel` |
-| `adt-worb` | montar uma rotina semanal | `adt-worb quero publicar 3 vídeos por semana` |
-| `adt-brex` | ter a revisão de um especialista | `adt-brex revisa como eu faço cold email` |
-| `adt-crit` | procurar falhas antes de lançar | `adt-crit vou lançar um curso de R$ 997 em 30 dias` |
-| `adt-dist` | encurtar um texto sem perder dados | `adt-dist resume em bullets: [colar o texto]` |
+| `adt-mode` | improve any request | `adt-mode: write an email to customers about the new price` |
+| `adt-reng` | start from the goal or a finished thing and work back to today | `adt-reng I want to launch a course in 90 days` |
+| `adt-darq` | compare options and decide | `adt-darq hire a freelancer or an employee?` |
+| `adt-repa` | think about the problem before the solution | `adt-repa my customers cancel in the second month` |
+| `adt-knex` | extract what matters from a material | `adt-knex [paste the text]` |
+| `adt-strad` | choose priorities and next steps | `adt-strad I make $12k a month and want to reach $20k` |
+| `adt-oppse` | find underexplored opportunities | `adt-oppse 5 opportunities for someone who knows Excel` |
+| `adt-worb` | build a weekly routine | `adt-worb I want to publish 3 videos a week` |
+| `adt-brex` | get an expert review | `adt-brex review how I do cold email` |
+| `adt-crit` | find flaws before launching | `adt-crit I am launching a $200 course in 30 days` |
+| `adt-dist` | shorten a text without losing data | `adt-dist summarize in bullets: [paste the text]` |

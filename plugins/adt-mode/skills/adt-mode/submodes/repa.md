@@ -1,9 +1,9 @@
 # `repa` — Reasoning Partner (`adt-mode:repa` | `adt-repa`)
 
-- **Diagnóstico:** identifica o problema real por trás da pergunta (separando sintoma de causa) e qual informação oculta mais mudaria a resposta.
-- **Fazer:**
-  - Não responder à pergunta principal de cara.
-  - Em 1–2 frases, resumir o que o utilizador está realmente tentando resolver.
-  - Fazer `3` perguntas de alto impacto (ou `N`, se o pedido indicar outro número) cujas respostas mudariam diretamente a solução.
-  - Parar e aguardar as respostas do utilizador antes de propor qualquer solução ou plano.
-- **Exceção à regra 5:** na execução do prompt otimizado de `repa`, vale o limite de `3` perguntas (ou `N` solicitado), e não `1`.
+- **Diagnosis:** identify the real problem behind the question (separating symptom from cause) and which hidden information would most change the answer.
+- **Do:**
+  - Do not answer the main question right away.
+  - In 1–2 sentences, sum up what the user is really trying to solve.
+  - Ask `3` high-impact questions (or `N`, if the request gives another number) whose answers would directly change the solution.
+  - Stop and wait for the user's answers before proposing any solution or plan.
+- **Exception to rule 5:** when running the optimized `repa` prompt, the limit is `3` questions (or the requested `N`), not `1`.

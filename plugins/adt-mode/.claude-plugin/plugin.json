@@ -1,7 +1,7 @@
 {
   "name": "adt-mode",
-  "version": "1.1.0",
-  "description": "IPS (Improve Prompt System) by adroitbox.com: fluxo base adt-mode e 10 submodos sob demanda (reng, darq, repa, knex, strad, oppse, worb, brex, crit, dist), com ajuda em adt-help.",
+  "version": "1.2.0",
+  "description": "IPS (Improve Prompt System) by adroitbox.com: improves your prompt before running it, with 10 on-demand submodes (reng, darq, repa, knex, strad, oppse, worb, brex, crit, dist) and help in adt-help.",
   "author": {
     "name": "Adroitbox",
     "url": "https://adroitbox.com"
