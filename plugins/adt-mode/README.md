@@ -32,7 +32,7 @@ Pronto quando: tiver assunto + até 120 palavras.
 Decisão: clientes atuais mantêm o preço antigo por um tempo? Recomendo que sim.
 ````
 
-Answer `pode seguir` ("go ahead") to run the prompt, or `pode seguir + your choice` to answer the question as well.
+Answer `pode seguir` ("go ahead") to accept the recommendation and run the prompt, or `pode seguir + your choice` to choose something else.
 
 > **Language:** adt-mode's own replies are in Portuguese. The language you ask for in the final result is kept.
 
