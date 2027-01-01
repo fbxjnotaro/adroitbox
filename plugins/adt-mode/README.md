@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-**adt-mode** is the first plugin from [adroitbox.com](https://adroitbox.com): an **IPS (Improve Prompt System)** that turns rough requests into compact, high-precision prompts before execution and pauses until you confirm (`"pode seguir"`).
+**adt-mode** is the first plugin from [adroitbox.com](https://adroitbox.com): an **IPS (Improve Prompt System)** that turns rough requests into compact, high-precision prompts before execution and waits for your go-ahead.
 
 It uses progressive loading so idle token cost stays minimal: only the base workflow (`skills/adt-mode/SKILL.md`) and the single requested submode (`skills/adt-mode/submodes/<key>.md`) are read on each turn.
 
@@ -20,30 +20,31 @@ adt-mode: write an email to my customers about the new price
 adt-mode does not write the email yet. It replies with a short diagnosis, a better prompt and at most one question. An illustrative reply:
 
 ````text
-Diagnóstico: faltam o preço novo e a data em que passa a valer.
+Diagnosis: the new price and the date it takes effect are missing.
 
 ```
-Objetivo: email em inglês que avisa os clientes do novo preço.
-Fazer: dizer o preço atual, o novo [preço] e a [data]; explicar o motivo em 1 frase.
-Não fazer: pedir desculpa mais de uma vez.
-Pronto quando: tiver assunto + até 120 palavras.
+Goal: an email that tells customers about the new price.
+Do: state the current price, the new [price] and the [date]; explain why in 1 sentence.
+Don't: apologize more than once.
+Done when: it has a subject line and up to 120 words.
 ```
 
-Decisão: clientes atuais mantêm o preço antigo por um tempo? Recomendo que sim.
+Decision: do current customers keep the old price for a while? I recommend yes.
+Reply "go ahead" to accept, or "go ahead + your choice".
 ````
 
-Answer `pode seguir` ("go ahead") to accept the recommendation and run the prompt, or `pode seguir + your choice` to choose something else.
+Reply `go ahead` to accept the recommendation and run the prompt, or `go ahead + your choice` to choose something else.
 
-> **Language:** adt-mode's own replies are in Portuguese. The language you ask for in the final result is kept.
+> **Language:** adt-mode replies in the language you write in, and uses English if that is unclear. You can approve in any language, for example `pode seguir` or `adelante`.
 
 ## How it works
 
-1. **Triagem** — separates what you stated from assumptions while keeping exact numbers, names, and target language intact.
-2. **Diagnóstico** — flags the main gap, risk, or ambiguity in 1–2 sentences.
-3. **Prompt otimizado** — returns one copy-ready prompt block with output format and length limits.
-4. **Escopo travado** — keeps scope locked; up to 2 optional suggestions appear outside the block as `[Opcional]`.
-5. **Decisão** — asks at most 1 decision question with a recommendation.
-6. **Pausa** — waits for `"pode seguir"` (or `"pode seguir + escolha"`) before executing.
+1. **Triage** — separates what you stated from assumptions while keeping exact numbers, names, and target language intact.
+2. **Diagnosis** — flags the main gap, risk, or ambiguity in 1–2 sentences.
+3. **Optimized prompt** — returns one copy-ready prompt block with output format and length limits.
+4. **Locked scope** — keeps scope locked; up to 2 optional suggestions appear outside the block as `[Optional]`.
+5. **Decision** — asks at most 1 decision question with a recommendation.
+6. **Pause** — waits for `go ahead` (or `go ahead + choice`) before executing.
 
 ## Submodes
 
@@ -63,7 +64,7 @@ Answer `pode seguir` ("go ahead") to accept the recommendation and run the promp
 
 ## Help
 
-Ask for help at any time. Help answers right away, without waiting for `pode seguir`.
+Ask for help at any time. Help answers right away, without waiting for a go-ahead.
 
 | Message | What you get |
 | --- | --- |

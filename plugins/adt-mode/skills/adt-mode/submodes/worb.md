@@ -1,8 +1,8 @@
 # `worb` — Workflow Builder (`adt-mode:worb` | `adt-worb`)
 
-- **Diagnóstico:** verifica se a meta semanal é mensurável e se cabe nos dias e minutos reais da semana sem depender de esforço extraordinário.
-- **Fazer:**
-  - Pular motivação, teoria e dicas soltas.
-  - Desenhar um workflow semanal repetível para bater `[meta semanal]` com: `gatilho de início`, `ações diárias` (duração e ordem), `pontos de conferência` (meio e fim da semana), `ciclo de retorno de informação` (ajuste quando o número cair) e `métricas de progresso` (ação diária controlada + resultado semanal).
-  - Incluir regra curta de recuperação para dia corrido ou atraso na semana.
-  - Marcadores comuns: `[dias/semana]`, `[min/dia]`, `[ferramentas]`.
+- **Diagnosis:** check whether the weekly goal is measurable and fits the real days and minutes of the week without extraordinary effort.
+- **Do:**
+  - Skip motivation, theory and loose tips.
+  - Design a repeatable weekly workflow to hit `[weekly goal]` with: `start trigger`, `daily actions` (duration and order), `checkpoints` (mid-week and end of week), `feedback loop` (what to adjust when the number drops) and `progress metrics` (daily action under control + weekly result).
+  - Include a short recovery rule for a busy day or a week that falls behind.
+  - Common placeholders: `[days/week]`, `[min/day]`, `[tools]`.

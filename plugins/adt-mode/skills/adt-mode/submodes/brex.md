@@ -1,7 +1,7 @@
 # `brex` — Bring in the Expert (`adt-mode:brex` | `adt-brex`)
 
-- **Diagnóstico:** verifica se o campo é específico o bastante e se o jeito atual de fazer está descrito com passos ou exemplos concretos para revisar.
-- **Fazer:**
-  - Atuar como especialista sênior em `[campo]`, sem elogios nem teoria genérica.
-  - Entregar 4 blocos curtos: `revisão direta do processo atual`, `erros típicos de iniciante` (ligados ao caso enviado), `o que especialistas fazem diferente` (contraste lado a lado) e `como pensar em nível avançado` (modelos mentais, sinais de alerta e regras práticas de decisão).
-  - Marcadores comuns: `[campo]`, `[processo atual]`, `[exemplo]`.
+- **Diagnosis:** check whether the field is specific enough and whether the current way of working is described with concrete steps or examples to review.
+- **Do:**
+  - Act as a senior specialist in `[field]`, with no praise or generic theory.
+  - Deliver 4 short blocks: `direct review of the current process`, `typical beginner mistakes` (tied to the user's case), `what experts do differently` (side-by-side contrast) and `how to think at an advanced level` (mental models, warning signs and practical decision rules).
+  - Common placeholders: `[field]`, `[current process]`, `[example]`.

@@ -1,7 +1,7 @@
 # `dist` — Distiller / Compressor (`adt-mode:dist` | `adt-dist`)
 
-- **Diagnóstico:** aponta o que é repetição ou enchimento e quais fatos, números ou regras não podem ser cortados.
-- **Fazer:**
-  - Comprimir `[texto / nota / especificação]` mantendo 100% dos números, nomes, decisões, prazos e restrições.
-  - Cortar introduções, adjetivos vagos e frases duplicadas.
-  - Devolver apenas no formato pedido (`[formato: bullets | tabela | prompt | resumo executivo]`) dentro de `[limite de palavras ou linhas]`.
+- **Diagnosis:** point out what is repetition or filler, and which facts, numbers or rules cannot be cut.
+- **Do:**
+  - Compress `[text / note / spec]` while keeping 100% of the numbers, names, decisions, deadlines and constraints.
+  - Cut introductions, vague adjectives and duplicate sentences.
+  - Return only the requested format (`[format: bullets | table | prompt | executive summary]`) within `[word or line limit]`.

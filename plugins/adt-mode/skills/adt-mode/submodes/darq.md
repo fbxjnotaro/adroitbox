@@ -1,8 +1,8 @@
 # `darq` — Decision Architect (`adt-mode:darq` | `adt-darq`)
 
-- **Diagnóstico:** verifica se as opções são comparáveis (incluindo manter o estado atual, se fizer sentido) e se prioridades e pesos estão claros.
-- **Fazer:**
-  - Montar matriz enxuta comparando todas as opções (`A`, `B` e extras) contra: `prioridades (com peso)`, `riscos principais`, `custo de oportunidade` e `efeito no longo prazo`.
-  - Indicar se a decisão é reversível ou irreversível e qual condição faria a escolha vencedora mudar.
-  - Apontar qual opção tem maior chance de dar certo para as prioridades dadas e por quê (até 3 linhas).
-  - Marcadores comuns: `[opções]`, `[prioridades]`, `[pesos]`, `[horizonte]`.
+- **Diagnosis:** check whether the options are comparable (including keeping things as they are, if that makes sense) and whether priorities and weights are clear.
+- **Do:**
+  - Build a lean matrix comparing all options (`A`, `B` and any others) against: `priorities (with weights)`, `main risks`, `opportunity cost` and `long-term effect`.
+  - Say whether the decision is reversible or irreversible, and which condition would change the winning choice.
+  - Point out which option is most likely to work for the given priorities, and why (up to 3 lines).
+  - Common placeholders: `[options]`, `[priorities]`, `[weights]`, `[horizon]`.

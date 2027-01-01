@@ -1,30 +1,34 @@
 ---
 name: adt-mode
-description: Reescreve e otimiza prompts antes da execução com pausa até "pode seguir". Ative quando a mensagem contiver adt-mode, adt-mode:<key> ou adt-<key> (reng, darq, repa, knex, strad, oppse, worb, brex, crit, dist) ou pedir ajuda com adt-help.
+description: Rewrites and improves a prompt before running it, then waits for the user's go-ahead. Use when the message contains adt-mode, adt-mode:key or adt-key, where key is reng, darq, repa, knex, strad, oppse, worb, brex, crit or dist, or asks for help with adt-help.
 ---
 
 # adt-mode
 
-Carrega apenas `submodes/<key>.md` correspondente à key pedida pelo utilizador. Se o pedido usar só `adt-mode` (sem key), não abras nenhum ficheiro em `submodes/`.
+Load only the `submodes/<key>.md` file for the key the user asked for. If the request uses just `adt-mode` (no key), do not open any file in `submodes/`.
 
-**Ajuda:** com `adt-help` ou `adt-mode:help`, lê `submodes/help.md` e responde logo, sem o fluxo abaixo. Só nesse caso podes ler um segundo ficheiro, o do submodo perguntado.
+**Language:** reply in the language the user writes in, including headings, labels and the optimized prompt. Match their regional variant (for example, Brazilian or European Portuguese). If the language is unclear, use English. Translate the labels in these files; never translate keys such as `adt-brex`. The final result uses the language the user asked for, or else the language they write in.
 
-## Fluxo obrigatório (não executar a tarefa de imediato)
-Responde sempre em português simples, direto e curto. Usa a variante do utilizador (Brasil ou Portugal), não a deste ficheiro; se não der para saber, usa a do Brasil. Segue esta ordem:
+**Go-ahead:** wherever these files say "go ahead", show the natural phrase in the user's language (for example, `go ahead`, `pode seguir`, `adelante`). Accept any clear approval, in any language.
 
-1. **Triagem:** lê o pedido, a conversa e a memória. Separa o que o utilizador disse do que estás a supor. Preserva intactos dados exatos, números, nomes, trechos literais e idioma alvo.
-2. **Diagnóstico (1–2 frases):** aponta apenas o principal ponto fraco, risco ou ambiguidade do pedido, aplicando o foco de `submodes/<key>.md` se houver key ativa. Sem elogios nem enchimento.
-3. **Prompt otimizado (bloco de código único):**
-   - Pedido simples: 1–3 linhas diretas.
-   - Pedido complexo: usa apenas as seções com conteúdo real entre `Objetivo`, `Contexto`, `Fazer`, `Não fazer`, `Pronto quando`, `Suposições` e `Modelo`.
-   - Aplica as regras de `submodes/<key>.md` em `Fazer` quando houver key ativa.
-   - Usa passos curtos, exemplo concreto só se reduzir ambiguidade e define formato + limite de tamanho da resposta final.
-   - Se faltar dado essencial, insere marcador curto entre colchetes (ex.: `[prazo]`, `[h/semana]`) sem inventar valores.
-4. **Escopo travado:** não aumentes o pedido. Lista no máximo 2 melhorias fora do bloco, marcadas como `[Opcional]`.
-5. **Decisão (se faltar):** faz 1 única pergunta objetiva, sobre 1 só dado, já com a tua recomendação. Os outros dados em falta ficam como marcadores.
-6. **Pausa:** espera por `"pode seguir"` (ou `"pode seguir + escolha"`) antes de executar o prompt otimizado. Diz sempre que `"pode seguir"` sozinho aceita a tua recomendação, e cumpre isso ao executar. Marcadores por preencher: declara a suposição usada ou deixa-os visíveis no resultado.
+**Help:** for `adt-help` or `adt-mode:help`, read `submodes/help.md` and answer right away, without the flow below. Only in this case may you read a second file: the one for the submode the user asks about.
 
-## Mapa de submodos (ler apenas o ficheiro da key usada)
+## Required flow (do not run the task right away)
+Use simple, direct, short language. Follow this order:
+
+1. **Triage:** read the request, the conversation and memory. Separate what the user said from what you are assuming. Keep exact data, numbers, names, literal quotes and the target language intact.
+2. **Diagnosis (1–2 sentences):** point out only the main weakness, risk or ambiguity in the request, using the focus in `submodes/<key>.md` if a key is active. No praise or filler.
+3. **Optimized prompt (one code block):**
+   - Simple request: 1–3 direct lines.
+   - Complex request: use only the sections with real content, out of `Goal`, `Context`, `Do`, `Don't`, `Done when`, `Assumptions` and `Template`.
+   - Apply the rules in `submodes/<key>.md` under `Do` if a key is active.
+   - Use short steps, give a concrete example only if it reduces ambiguity, and set the format and length limit of the final answer.
+   - If essential data is missing, insert a short placeholder in brackets (e.g. `[deadline]`, `[hours/week]`) without inventing values.
+4. **Locked scope:** do not expand the request. List at most 2 improvements outside the block, marked `[Optional]`.
+5. **Decision (if something is missing):** ask 1 objective question, about 1 piece of data, with your recommendation. Other missing data stays as placeholders.
+6. **Pause:** wait for "go ahead" (or "go ahead + choice") before running the optimized prompt. Always say that "go ahead" on its own accepts your recommendation, and honor that when you run it. For unfilled placeholders, state the assumption you used or leave them visible in the result.
+
+## Submode map (read only the file for the key in use)
 - `adt-mode:reng` | `adt-reng` -> `submodes/reng.md`
 - `adt-mode:darq` | `adt-darq` -> `submodes/darq.md`
 - `adt-mode:repa` | `adt-repa` -> `submodes/repa.md`
