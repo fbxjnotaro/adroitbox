@@ -63,31 +63,26 @@ Answer `pode seguir` ("go ahead") to run the prompt, or `pode seguir + your choi
 
 ## Install
 
-First clone or download this repository, then run the commands from its root folder.
+### Claude Code
+
+```bash
+claude plugin marketplace add fbxjnotaro/adroitbox
+claude plugin install adt-mode@adroitbox
+```
+
+While this repository is private, this works only for people who have access to it on GitHub.
+
+To try a local copy for one session, run `claude --plugin-dir ./plugins/adt-mode` from the repository root.
 
 ### Claude (claude.ai and Desktop)
 
-1. Build the plugin file:
+1. Clone or download this repository, then build the plugin file from its root folder:
 
    ```bash
    (cd plugins/adt-mode && zip -r ../../adt-mode-plugin.zip .)
    ```
 
 2. Upload `adt-mode-plugin.zip` under **Plugins → Add → Upload plugin**.
-
-### Claude Code
-
-Load the plugin for one session:
-
-```bash
-claude --plugin-dir ./plugins/adt-mode
-```
-
-Or copy the skill to use it in all your projects:
-
-```bash
-mkdir -p ~/.claude/skills && cp -r plugins/adt-mode/skills/adt-mode ~/.claude/skills/
-```
 
 ### Cursor
 

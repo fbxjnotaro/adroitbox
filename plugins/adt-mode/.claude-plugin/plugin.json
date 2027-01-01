@@ -2,6 +2,10 @@
   "name": "adt-mode",
   "version": "1.0.0",
   "description": "IPS (Improve Prompt System) by adroitbox.com: fluxo base adt-mode e 10 submodos sob demanda (reng, darq, repa, knex, strad, oppse, worb, brex, crit, dist).",
+  "author": {
+    "name": "Adroitbox",
+    "url": "https://adroitbox.com"
+  },
   "homepage": "https://adroitbox.com",
   "license": "MIT"
 }

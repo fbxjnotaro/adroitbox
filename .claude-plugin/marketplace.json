@@ -1,0 +1,15 @@
+{
+  "name": "adroitbox",
+  "description": "Improvement systems for AI by adroitbox.com",
+  "owner": {
+    "name": "Adroitbox",
+    "url": "https://adroitbox.com"
+  },
+  "plugins": [
+    {
+      "name": "adt-mode",
+      "source": "./plugins/adt-mode",
+      "description": "IPS (Improve Prompt System) — fluxo base adt-mode + 10 submodos sob demanda."
+    }
+  ]
+}
