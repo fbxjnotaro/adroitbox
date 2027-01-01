@@ -1,0 +1,5 @@
+---
+description: Roteamento para adt-mode (IPS) e submodos adt-key
+alwaysApply: true
+---
+Se a mensagem contiver `adt-mode` ou `adt-<key>`, lê `skills/adt-mode/SKILL.md` e apenas `skills/adt-mode/submodes/<key>.md`.

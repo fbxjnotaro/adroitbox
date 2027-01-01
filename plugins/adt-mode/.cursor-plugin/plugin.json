@@ -1,0 +1,10 @@
+{
+  "name": "adt-mode",
+  "displayName": "adt-mode (IPS)",
+  "version": "1.0.0",
+  "description": "IPS (Improve Prompt System) by adroitbox.com: fluxo base adt-mode e 10 submodos sob demanda.",
+  "homepage": "https://adroitbox.com",
+  "logo": "./assets/icon.svg",
+  "rules": "./rules",
+  "skills": "./skills"
+}
