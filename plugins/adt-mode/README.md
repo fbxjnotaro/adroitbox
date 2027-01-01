@@ -6,6 +6,33 @@
 
 It uses progressive loading so idle token cost stays minimal: only the base workflow (`skills/adt-mode/SKILL.md`) and the single requested submode (`skills/adt-mode/submodes/<key>.md`) are read on each turn.
 
+## Quick start
+
+Add `adt-mode` to any request, or a shortcut such as `adt-crit` to use a submode:
+
+```text
+adt-mode: write an email to my customers about the new price
+```
+
+adt-mode does not write the email yet. It replies with a short diagnosis, a better prompt and at most one question. An illustrative reply:
+
+````text
+Diagnóstico: faltam o preço novo e a data em que passa a valer.
+
+```
+Objetivo: email em inglês que avisa os clientes do novo preço.
+Fazer: dizer o preço atual, o novo [preço] e a [data]; explicar o motivo em 1 frase.
+Não fazer: pedir desculpa mais de uma vez.
+Pronto quando: tiver assunto + até 120 palavras.
+```
+
+Decisão: clientes atuais mantêm o preço antigo por um tempo? Recomendo que sim.
+````
+
+Answer `pode seguir` ("go ahead") to run the prompt, or `pode seguir + your choice` to answer the question as well.
+
+> **Language:** adt-mode's own replies are in Portuguese. The language you ask for in the final result is kept.
+
 ## How it works
 
 1. **Triagem** — separates what you stated from assumptions while keeping exact numbers, names, and target language intact.
@@ -33,10 +60,39 @@ It uses progressive loading so idle token cost stays minimal: only the base work
 
 ## Install
 
-- **Claude (`claude.ai` / Desktop):** Upload `adt-mode-plugin.zip` under **Plugins → Add → Upload plugin** (`Plugin hochladen`).
-- **Cursor:** Load via `.cursor-plugin/marketplace.json` or copy `skills/adt-mode` to `.cursor/skills/` and `rules/adt-mode.mdc` to `.cursor/rules/`.
-- **Claude Code:** Copy `skills/adt-mode` to `.claude/skills/`.
+First clone or download this repository, then run the commands from its root folder.
 
-## License & Brand
+### Claude (claude.ai and Desktop)
+
+1. Build the plugin file:
+
+   ```bash
+   (cd plugins/adt-mode && zip -r ../../adt-mode-plugin.zip .)
+   ```
+
+2. Upload `adt-mode-plugin.zip` under **Plugins → Add → Upload plugin**.
+
+### Claude Code
+
+Load the plugin for one session:
+
+```bash
+claude --plugin-dir ./plugins/adt-mode
+```
+
+Or copy the skill to use it in all your projects:
+
+```bash
+mkdir -p ~/.claude/skills && cp -r plugins/adt-mode/skills/adt-mode ~/.claude/skills/
+```
+
+### Cursor
+
+Load the catalog in `.cursor-plugin/marketplace.json`, or copy these into your project:
+
+- `plugins/adt-mode/skills/adt-mode` to `.cursor/skills/`
+- `plugins/adt-mode/rules/adt-mode.mdc` to `.cursor/rules/`
+
+## Brand
 
 Built by [adroitbox.com](https://adroitbox.com).
