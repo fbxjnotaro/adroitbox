@@ -6,3 +6,4 @@
   - For a **finished artifact**: extract its structure/parts, reconstruct the model/logic behind it and validate against real behavior (including bottlenecks).
   - If the original deadline is not viable or optimal, do not change it silently: keep it in the diagnosis and suggest the revised deadline under `[Optional]`.
   - Common placeholders: `[level]`, `[hours/week]`, `[budget]`, `[deadline]`.
+- **Shallow if:** a step cannot be verified, or a key decision has no trade-off.

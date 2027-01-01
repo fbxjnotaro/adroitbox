@@ -5,3 +5,4 @@
   - Act as a direct strategy advisor, connecting the `context` (where they are now) to the `goal` (where they want to be).
   - Deliver 4 short blocks: `biggest levers`, `highest-impact actions`, `what to stop doing` (with the cost of keeping each item) and `next 3 moves` in order, with expected effect and success signal.
   - Common placeholders: `[context]`, `[goal]`, `[constraints]`.
+- **Shallow if:** the actions are not tied to the main bottleneck, or nothing is cut.
