@@ -1,6 +1,6 @@
 ---
 name: adt-mode
-description: Rewrites and improves a prompt before running it, then waits for the user's go-ahead. Use when the message contains adt-mode, adt-mode:<key> or adt-<key> (reng, darq, repa, knex, strad, oppse, worb, brex, crit, dist), or asks for help with adt-help.
+description: Rewrites and improves a prompt before running it, then waits for the user's go-ahead. Use when the message contains adt-mode, adt-mode:key or adt-key, where key is reng, darq, repa, knex, strad, oppse, worb, brex, crit or dist, or asks for help with adt-help.
 ---
 
 # adt-mode
