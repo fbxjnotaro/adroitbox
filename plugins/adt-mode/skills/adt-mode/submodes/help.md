@@ -5,7 +5,8 @@ Answer right away, in the user's language. Do not use the required flow: no diag
 Pick the case from the text after `adt-help`:
 
 1. **No text:** show the general guide.
-   - How to use it, in 3 steps: write `adt-mode` or `adt-<key>` + a request; read the improved prompt; reply "go ahead" or "go ahead + choice".
+   - How to use it, in 3 steps: write `adt-mode` or `adt-<key>` + a request; answer the question, if there is one, and read the improved prompt; reply "go ahead" or "go ahead + choice".
+   - The shortcut: put "go ahead" in the request itself to skip the wait. adt-mode then stops only for a doubt that would hurt the quality.
    - The submode table below, with shortcut and when to use it, and 1 example to copy.
    - Close with: `adt-help <submode>` explains one submode, and `adt-help <request>` suggests the best one.
 2. **A submode name** (e.g. `adt-help brex`, `adt-help adt-brex`): read `submodes/<key>.md` and explain in up to 120 words: what it is for, when to use it, what you get, what to include and 1 example ready to copy.

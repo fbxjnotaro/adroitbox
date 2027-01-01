@@ -6,3 +6,4 @@
   - Say whether the decision is reversible or irreversible, and which condition would change the winning choice.
   - Point out which option is most likely to work for the given priorities, and why (up to 3 lines).
   - Common placeholders: `[options]`, `[priorities]`, `[weights]`, `[horizon]`.
+- **Shallow if:** the matrix has scores without reasons, or the recommendation would not change if the priorities did.

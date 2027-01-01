@@ -9,7 +9,7 @@
     {
       "name": "adt-mode",
       "source": "./plugins/adt-mode",
-      "description": "IPS (Improve Prompt System): improves your prompt before running it, with 10 on-demand submodes and help."
+      "description": "IPS (Improve Prompt System): finds the intention behind your request and improves the prompt before running it, with 10 on-demand submodes and help."
     }
   ]
 }
