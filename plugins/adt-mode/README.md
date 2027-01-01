@@ -98,8 +98,6 @@ claude plugin marketplace add fbxjnotaro/adroitbox
 claude plugin install adt-mode@adroitbox
 ```
 
-While this repository is private, this works only for people who have access to it on GitHub.
-
 To try a local copy for one session, run `claude --plugin-dir ./plugins/adt-mode` from the repository root.
 
 ### Claude (claude.ai and Desktop)
