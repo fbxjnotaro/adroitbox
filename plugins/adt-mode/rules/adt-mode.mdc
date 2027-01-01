@@ -2,4 +2,4 @@
 description: Roteamento para adt-mode (IPS) e submodos adt-key
 alwaysApply: true
 ---
-Se a mensagem contiver `adt-mode` ou `adt-<key>`, lê `skills/adt-mode/SKILL.md` e apenas `skills/adt-mode/submodes/<key>.md`.
+Se a mensagem contiver `adt-mode`, `adt-mode:<key>` ou `adt-<key>` (reng, darq, repa, knex, strad, oppse, worb, brex, crit, dist), usa a skill `adt-mode`. Com key, lê também `submodes/<key>.md` na pasta dessa skill. Sem key, não abras nenhum ficheiro em `submodes/`.
